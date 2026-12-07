@@ -3,7 +3,7 @@ import { BUSINESS } from "@/lib/data";
 
 export function CurvyFooter() {
   return (
-    <footer className="relative overflow-hidden bg-cream pt-4 text-cream lg:pl-[120px]">
+    <footer className="relative overflow-hidden bg-cream pt-4 text-cream">
       {/* Animated double-layer river wave */}
       <div className="relative w-full overflow-hidden leading-none">
         <svg
@@ -25,7 +25,7 @@ export function CurvyFooter() {
         </svg>
       </div>
 
-      <div className="rounded-t-[48px] bg-forest pb-28 pt-6 sm:rounded-t-none lg:pb-12">
+      <div className="rounded-t-[48px] bg-forest pb-28 pt-6 sm:rounded-t-none lg:pb-12 lg:pl-[112px]">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             <div>

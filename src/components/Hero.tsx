@@ -7,27 +7,27 @@ import { PHONE_HREF, waLink } from "@/lib/whatsapp";
 
 const FLOATING_CARDS = [
   {
-    src: "/images/hero-eggs.svg",
+    src: "/images/prod-eggs.jpg",
     label: "Fresh Eggs",
-    alt: "Fresh brown eggs in crates (sample image)",
-    rotate: "-4deg",
+    alt: "Fresh brown eggs in farm cartons",
+    rotate: "-3deg",
     offset: "mt-0",
     duration: 5.5,
   },
   {
-    src: "/images/hero-chicks.svg",
+    src: "/images/prod-chicks.jpg",
     label: "Day-Old Chicks",
-    alt: "Healthy day-old chicks (sample image)",
-    rotate: "3deg",
-    offset: "mt-10",
+    alt: "Healthy fluffy day-old chicks in brooder",
+    rotate: "2.5deg",
+    offset: "mt-8 lg:mt-10",
     duration: 6.4,
   },
   {
-    src: "/images/hero-bird.svg",
+    src: "/images/prod-birds.jpg",
     label: "Live Birds",
-    alt: "Healthy poultry bird on farm (sample image)",
+    alt: "Healthy poultry birds raised on the farm",
     rotate: "-2deg",
-    offset: "mt-4",
+    offset: "mt-3 lg:mt-4",
     duration: 7.0,
   },
 ];
@@ -41,46 +41,46 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-forest pb-24 pt-16 text-cream sm:pb-28 sm:pt-24 lg:min-h-[88vh] lg:pl-[120px]"
+      className="relative flex items-center overflow-hidden bg-forest pb-28 pt-16 text-cream sm:pb-32 sm:pt-24 lg:min-h-[88vh] lg:py-28 lg:pl-[112px]"
       style={{
         borderBottomLeftRadius: "64px",
         borderBottomRightRadius: "64px",
       }}
     >
-      {/* Background image + Forest Green gradient overlay */}
+      {/* Real Hero Farm Background Image + Forest Green gradient overlay */}
       <Image
-        src="/images/hero-farm.svg"
-        alt="La Davys Venture poultry farm landscape (sample image)"
+        src="/images/hero-farm.jpg"
+        alt="La Davys Venture healthy poultry flock on the farm"
         fill
         priority
-        className="object-cover opacity-55"
+        className="object-cover object-center opacity-70"
       />
       <div
         aria-hidden="true"
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(105deg, rgba(11,59,46,0.92) 0%, rgba(11,59,46,0.75) 55%, rgba(11,59,46,0.45) 100%)",
+            "linear-gradient(100deg, rgba(11,59,46,0.95) 0%, rgba(11,59,46,0.82) 48%, rgba(11,59,46,0.42) 100%)",
         }}
       />
 
-      <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-12">
         {/* Left copy */}
         <motion.div
           initial={shouldReduce ? false : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="lg:col-span-7"
+          className="lg:col-span-6"
         >
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-yolk">
             FARM-DIRECT · UYO, AKWA IBOM
           </p>
 
-          <h1 className="mt-4 font-display text-[clamp(2.5rem,6vw,5rem)] font-bold leading-[1.06] text-cream">
+          <h1 className="mt-4 font-display text-[clamp(2.5rem,5.5vw,4.75rem)] font-bold leading-[1.06] text-cream">
             Fresh from our farm to your table.
           </h1>
 
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-cream/85 sm:text-lg">
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-cream/90 sm:text-lg">
             Eggs, day-old chicks, live birds, processed chicken and livestock
             feed, supplied in Uyo and beyond.
           </p>
@@ -98,23 +98,24 @@ export function Hero() {
 
             <a
               href={PHONE_HREF}
-              className="inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-full border-2 border-cream/75 px-8 text-base font-semibold text-cream transition-colors hover:bg-cream/10 active:scale-[0.97]"
+              className="inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-full border-2 border-cream/80 bg-forest/30 px-8 text-base font-semibold text-cream backdrop-blur-sm transition-colors hover:bg-cream/15 active:scale-[0.97]"
             >
               <PhoneCall className="h-5 w-5" aria-hidden="true" />
               <span>Call Now</span>
             </a>
           </div>
 
-          <p className="mt-7 text-sm font-medium text-cream/80">
+          <p className="mt-7 text-sm font-medium text-cream/85">
             CAC Registered (6918072) · Since 2023 · Uyo
           </p>
         </motion.div>
 
-        {/* Right floating cards */}
-        <div className="grid grid-cols-3 gap-3 sm:gap-5 lg:col-span-5">
+        {/* Right floating real photo cards */}
+        <div className="grid grid-cols-3 gap-3 sm:gap-4 lg:col-span-6 lg:gap-5">
           {FLOATING_CARDS.map((card) => (
-            <motion.div
+            <motion.a
               key={card.label}
+              href="#products"
               animate={
                 shouldReduce
                   ? undefined
@@ -126,20 +127,20 @@ export function Hero() {
                 ease: "easeInOut",
               }}
               style={{ rotate: card.rotate }}
-              className={`${card.offset} relative overflow-hidden rounded-[28px] border border-cream/40 bg-cream/15 p-2 shadow-float backdrop-blur-md`}
+              className={`${card.offset} group relative block overflow-hidden rounded-[26px] border border-cream/45 bg-cream/20 p-2 shadow-float backdrop-blur-md transition-transform duration-300 hover:scale-[1.03] lg:rounded-[30px] lg:p-2.5`}
             >
-              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[22px]">
+              <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[20px] lg:rounded-[22px]">
                 <Image
                   src={card.src}
                   alt={card.alt}
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <span className="mt-2 block rounded-full bg-cream/80 px-2.5 py-1 text-center text-[11px] font-bold text-forest backdrop-blur-sm sm:text-xs">
+              <span className="mt-2 block rounded-full bg-cream/90 px-2.5 py-1.5 text-center text-[11px] font-bold text-forest shadow-sm backdrop-blur-sm sm:text-xs">
                 {card.label}
               </span>
-            </motion.div>
+            </motion.a>
           ))}
         </div>
       </div>

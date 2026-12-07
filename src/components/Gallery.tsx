@@ -35,13 +35,13 @@ export function Gallery() {
   return (
     <section
       id="gallery"
-      className="relative overflow-hidden rounded-[48px] bg-forest py-16 text-cream sm:rounded-[64px] sm:py-24 lg:pl-[120px]"
+      className="relative overflow-hidden rounded-[48px] bg-forest py-16 text-cream sm:rounded-[64px] sm:py-24 lg:pl-[112px]"
     >
       <Image
-        src="/images/gallery-bg.svg"
+        src="/images/bg-farm.jpg"
         alt=""
         fill
-        className="object-cover opacity-35"
+        className="object-cover opacity-25"
       />
       <div
         aria-hidden="true"
@@ -52,12 +52,12 @@ export function Gallery() {
         <SectionHeading
           eyebrow="FARM GALLERY"
           title="Inside La Davys Venture"
-          subtitle="Sample demo visuals — ready to be replaced with real farm photos from Daniel Effiong."
+          subtitle="A closer look at our fresh eggs, day-old chicks, live birds, and daily farm supply in Uyo."
           dark
           centered
         />
 
-        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 lg:gap-5">
           {GALLERY_ITEMS.map((item, idx) => (
             <button
               key={item.id}
@@ -71,6 +71,9 @@ export function Gallery() {
                 fill
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <span className="pointer-events-none absolute inset-x-3 bottom-3 hidden rounded-full bg-forest/80 px-3 py-1.5 text-center text-xs font-medium text-cream opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 lg:block">
+                {item.caption}
+              </span>
               <span className="sr-only">View {item.caption}</span>
             </button>
           ))}

@@ -47,24 +47,24 @@ export function FloatingSidebar() {
   return (
     <aside
       aria-label="Section navigation"
-      className="group fixed left-6 top-1/2 z-40 hidden w-[72px] -translate-y-1/2 flex-col items-center justify-between gap-4 overflow-hidden rounded-full border border-cream/50 bg-cream/75 p-3 shadow-float backdrop-blur-md transition-[width] duration-300 hover:w-[210px] hover:items-stretch lg:flex"
+      className="group fixed left-5 top-1/2 z-40 hidden w-[68px] -translate-y-1/2 flex-col items-stretch justify-between gap-3.5 overflow-hidden rounded-[34px] border border-cream/60 bg-cream/85 p-2.5 shadow-float backdrop-blur-md transition-[width] duration-300 ease-out hover:w-[204px] lg:flex"
     >
       {/* Gold egg logo mark */}
       <a
         href="#home"
-        className="flex items-center gap-3 px-1.5 py-1 text-forest"
+        className="flex h-12 w-full items-center rounded-full text-forest transition-colors hover:bg-forest-tint/60"
         aria-label="La Davys Venture Home"
       >
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-yolk text-forest">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-yolk text-forest shadow-sm">
           <Egg className="h-5 w-5" aria-hidden="true" />
         </span>
-        <span className="whitespace-nowrap font-display text-sm font-bold opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+        <span className="max-w-0 overflow-hidden whitespace-nowrap font-display text-sm font-bold opacity-0 transition-all duration-200 group-hover:ml-2.5 group-hover:max-w-[120px] group-hover:pr-3 group-hover:opacity-100">
           La Davys
         </span>
       </a>
 
       {/* Links */}
-      <nav className="flex flex-col gap-1.5">
+      <nav className="flex w-full flex-col gap-1.5">
         {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
           const isActive = activeId === id;
           return (
@@ -72,16 +72,16 @@ export function FloatingSidebar() {
               key={id}
               href={`#${id}`}
               aria-label={label}
-              className={`flex min-h-[44px] items-center gap-3 rounded-full px-1.5 transition-colors ${
+              className={`flex h-12 w-full items-center rounded-full transition-colors ${
                 isActive
-                  ? "bg-yolk font-bold text-forest"
+                  ? "bg-yolk font-bold text-forest shadow-sm"
                   : "text-forest/80 hover:bg-forest-tint hover:text-forest"
               }`}
             >
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center">
                 <Icon className="h-5 w-5" aria-hidden="true" />
               </span>
-              <span className="whitespace-nowrap text-sm opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span className="max-w-0 overflow-hidden whitespace-nowrap text-sm opacity-0 transition-all duration-200 group-hover:ml-1.5 group-hover:max-w-[120px] group-hover:pr-3 group-hover:opacity-100">
                 {label}
               </span>
             </a>
@@ -93,12 +93,12 @@ export function FloatingSidebar() {
       <a
         href={PHONE_HREF}
         aria-label="Call La Davys Venture"
-        className="flex min-h-[44px] items-center gap-3 rounded-full bg-forest px-1.5 text-cream transition-transform hover:scale-[1.03]"
+        className="flex h-12 w-full items-center rounded-full bg-forest text-cream transition-transform hover:scale-[1.02]"
       >
-        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-yolk text-forest">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-yolk text-forest">
           <PhoneCall className="h-5 w-5" aria-hidden="true" />
         </span>
-        <span className="whitespace-nowrap text-sm font-semibold opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+        <span className="max-w-0 overflow-hidden whitespace-nowrap text-sm font-semibold opacity-0 transition-all duration-200 group-hover:ml-2.5 group-hover:max-w-[120px] group-hover:pr-3 group-hover:opacity-100">
           Call Now
         </span>
       </a>

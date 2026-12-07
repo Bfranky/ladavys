@@ -47,13 +47,13 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden rounded-t-[48px] bg-forest py-16 text-cream sm:rounded-t-[64px] sm:py-24 lg:pl-[120px]"
+      className="relative overflow-hidden rounded-t-[48px] bg-forest py-16 text-cream sm:rounded-t-[64px] sm:py-24 lg:pl-[112px]"
     >
       <Image
-        src="/images/contact-bg.svg"
+        src="/images/bg-farm.jpg"
         alt=""
         fill
-        className="object-cover opacity-40"
+        className="object-cover opacity-25"
       />
       <div
         aria-hidden="true"

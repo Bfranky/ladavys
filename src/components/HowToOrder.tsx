@@ -30,7 +30,7 @@ export function HowToOrder() {
   );
 
   return (
-    <section className="py-16 sm:py-24 lg:pl-[120px]">
+    <section className="py-16 sm:py-24 lg:pl-[112px]">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="HOW TO ORDER"

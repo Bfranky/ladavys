@@ -17,7 +17,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden py-16 sm:py-24 lg:pl-[120px]"
+      className="relative overflow-hidden py-16 sm:py-24 lg:pl-[112px]"
     >
       {/* Faint decorative egg outline */}
       <svg
@@ -42,8 +42,8 @@ export function About() {
         >
           <div className="relative col-span-7 aspect-[4/5] overflow-hidden rounded-tl-[110px] rounded-tr-[40px] rounded-br-[110px] rounded-bl-[40px] shadow-float">
             <Image
-              src="/images/about-1.svg"
-              alt="La Davys Venture poultry farm care (sample image)"
+              src="/images/about-1.jpg"
+              alt="La Davys Venture modern poultry house"
               fill
               className="object-cover"
             />
@@ -52,8 +52,8 @@ export function About() {
           <div className="col-span-5 flex flex-col justify-between gap-4 pt-8">
             <div className="relative aspect-square overflow-hidden rounded-full shadow-float">
               <Image
-                src="/images/about-2.svg"
-                alt="Freshly sorted brown eggs (sample image)"
+                src="/images/about-2.jpg"
+                alt="Freshly collected farm eggs in a basket"
                 fill
                 className="object-cover"
               />
@@ -61,8 +61,8 @@ export function About() {
 
             <div className="relative aspect-[4/3] overflow-hidden rounded-[32px] shadow-float">
               <Image
-                src="/images/about-3.svg"
-                alt="Agricultural produce supply in Uyo (sample image)"
+                src="/images/about-3.jpg"
+                alt="Livestock and poultry feed supply in Uyo"
                 fill
                 className="object-cover"
               />

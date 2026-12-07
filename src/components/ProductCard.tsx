@@ -21,7 +21,9 @@ export function ProductCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.55, ease: "easeOut", delay: index * 0.08 }}
-      className="group flex min-w-[82%] snap-center flex-col justify-between rounded-card bg-cream p-3 shadow-float transition-all duration-300 hover:-translate-y-2 hover:shadow-floatHover sm:min-w-0"
+      className={`group flex min-w-[82%] snap-center flex-col justify-between rounded-card bg-cream p-3 shadow-float transition-all duration-300 hover:-translate-y-2 hover:shadow-floatHover sm:min-w-0 lg:col-span-2 ${
+        index === 3 ? "lg:col-start-2" : ""
+      }`}
     >
       <div>
         <div className="relative aspect-[16/11] w-full overflow-hidden rounded-[26px]">

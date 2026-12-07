@@ -9,7 +9,7 @@ const METHODS = [
 
 export function Payments() {
   return (
-    <section className="py-16 sm:py-20 lg:pl-[120px]">
+    <section className="py-16 sm:py-20 lg:pl-[112px]">
       <div className="mx-auto max-w-4xl px-5 sm:px-8">
         <div className="rounded-[40px] bg-yolk-tint p-8 text-center shadow-float sm:p-12">
           <SectionHeading

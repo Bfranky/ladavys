@@ -31,7 +31,7 @@ export function WhyUs() {
   const shouldReduce = useReducedMotion();
 
   return (
-    <section id="why-us" className="relative py-10 lg:pl-[120px]">
+    <section id="why-us" className="relative py-10">
       {/* Top river wave */}
       <div className="w-full overflow-hidden leading-none">
         <svg
@@ -65,7 +65,8 @@ export function WhyUs() {
           <path d="M100 15 C150 15 185 95 185 155 C185 215 148 245 100 245 C52 245 15 215 15 155 C15 95 50 15 100 15 Z" />
         </svg>
 
-        <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="relative z-10 lg:pl-[112px]">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="WHY CHOOSE US"
             title="Simple, honest poultry & feed supply."
@@ -98,6 +99,7 @@ export function WhyUs() {
                 </p>
               </motion.div>
             ))}
+          </div>
           </div>
         </div>
       </div>
